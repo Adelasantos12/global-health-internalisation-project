@@ -1,0 +1,41 @@
+<svg width="1000" height="500" viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1000" height="500" fill="#FFFFFF"/>
+
+  <!-- Layers -->
+  <!-- Layer 3: BPE-ICR -->
+  <rect x="250" y="320" width="500" height="100" fill="#F8F9FA" stroke="#6C757D" stroke-width="0.5" stroke-dasharray="4"/>
+  <text x="500" y="360" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#2F4F4F">BPE-ICR (Dependent Structural Formalisation)</text>
+  <text x="500" y="385" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#6C757D">Formalises the interpretation of Legal Anchoring (N02) as a high-reach node (IR=3.599)</text>
+  <text x="500" y="405" font-family="Helvetica, Arial, sans-serif" font-size="11" font-style="italic" text-anchor="middle" fill="#8B0000">Does not independently confirm findings</text>
+
+  <!-- Layer 2: NormTrace -->
+  <rect x="250" y="190" width="500" height="100" fill="#FFF9DB" stroke="#D4AF37" stroke-width="1.5"/>
+  <text x="500" y="230" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#2F4F4F">NORMTRACE (Legal Observational Layer)</text>
+  <text x="500" y="255" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#2F4F4F">Identifies specific legal gaps and anchoring variation (Mexico disaggregated data)</text>
+
+  <!-- Layer 1: ML/ICI -->
+  <rect x="250" y="60" width="500" height="100" fill="#E9ECEF" stroke="#4682B4" stroke-width="1.5"/>
+  <text x="500" y="100" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#2F4F4F">ML / ICI (Empirical Associative Layer)</text>
+  <text x="500" y="125" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#2F4F4F">Identifies statistical associates: Regulatory Quality, Persistence (Inertia finding)</text>
+
+  <!-- Braces/Markers for Independence -->
+  <path d="M 760 60 L 780 60 L 780 290 L 760 290" fill="none" stroke="#2F4F4F" stroke-width="1"/>
+  <text x="790" y="175" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#2F4F4F">Methodologically Independent</text>
+  <text x="790" y="190" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#2F4F4F">Consistency</text>
+  <text x="790" y="210" font-family="Helvetica, Arial, sans-serif" font-size="10" font-style="italic" fill="#6C757D">(Suggestive, not confirmatory)</text>
+
+  <!-- Arrows for Dependency -->
+  <path d="M 450 290 L 450 320" stroke="#6C757D" stroke-width="1" stroke-dasharray="2" marker-end="url(#arrowhead)"/>
+  <path d="M 550 160 L 550 320" stroke="#6C757D" stroke-width="1" stroke-dasharray="2" marker-end="url(#arrowhead)"/>
+  <text x="560" y="305" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#6C757D">Edge weights calibrated from ML + Legal findings</text>
+
+  <!-- Annotations -->
+  <text x="100" y="30" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#2F4F4F">Evidence Architecture: Three Layers of Research Inference</text>
+
+  <!-- Markers -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="0" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#6C757D" />
+    </marker>
+  </defs>
+</svg>
