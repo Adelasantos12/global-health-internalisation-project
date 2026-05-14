@@ -1,0 +1,47 @@
+<svg width="800" height="400" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="400" fill="#FFFFFF"/>
+
+  <!-- Layers -->
+  <!-- Layer 5: Durability -->
+  <rect x="150" y="300" width="500" height="40" fill="#E9ECEF" stroke="#CED4DA" stroke-width="0.5"/>
+  <text x="400" y="325" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#6C757D">Layer 5: Institutional Durability</text>
+
+  <!-- Layer 4: Oversight -->
+  <rect x="150" y="240" width="500" height="40" fill="#F1F3F5" stroke="#CED4DA" stroke-width="0.5"/>
+  <text x="400" y="265" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#6C757D">Layer 4: Legislative Oversight</text>
+
+  <!-- Layer 3: Coordination -->
+  <rect x="150" y="180" width="500" height="40" fill="#F8F9FA" stroke="#CED4DA" stroke-width="0.5"/>
+  <text x="400" y="205" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#6C757D">Layer 3: Administrative Operationalisation</text>
+
+  <!-- Layer 2: Anchoring -->
+  <rect x="150" y="120" width="500" height="40" fill="#FFF9DB" stroke="#D4AF37" stroke-width="1.5"/>
+  <text x="400" y="145" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#2F4F4F">Layer 2: Legal Anchoring</text>
+
+  <!-- Crack/Failure in Layer 2 -->
+  <path d="M 350 120 L 370 140 L 360 160" stroke="#8B0000" stroke-width="1.5" fill="none"/>
+  <path d="M 450 120 L 430 140 L 440 160" stroke="#8B0000" stroke-width="1.5" fill="none"/>
+  <text x="500" y="110" font-family="Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#8B0000">Level 0 Gaps (PoE Obligations)</text>
+
+  <!-- Layer 1: Ratification -->
+  <rect x="150" y="60" width="500" height="40" fill="#FFFFFF" stroke="#6C757D" stroke-width="0.5"/>
+  <text x="400" y="85" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#6C757D">Layer 1: Treaty Ratification</text>
+
+  <!-- Signal Flow -->
+  <path d="M 400 20 L 400 50" stroke="#2F4F4F" stroke-width="2" marker-end="url(#arrow-main)"/>
+  <path d="M 400 100 L 400 115" stroke="#2F4F4F" stroke-width="1.5" opacity="0.8" marker-end="url(#arrow-main)"/>
+  <path d="M 400 160 L 400 175" stroke="#2F4F4F" stroke-width="1.0" opacity="0.6" marker-end="url(#arrow-main)"/>
+  <path d="M 400 220 L 400 235" stroke="#2F4F4F" stroke-width="0.7" opacity="0.4" marker-end="url(#arrow-main)"/>
+  <path d="M 400 280 L 400 295" stroke="#2F4F4F" stroke-width="0.5" opacity="0.2" marker-end="url(#arrow-main)"/>
+
+  <!-- Leakage/Attenuation label -->
+  <text x="410" y="40" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#2F4F4F">International Signal</text>
+  <text x="410" y="360" font-family="Helvetica, Arial, sans-serif" font-size="10" font-style="italic" fill="#6C757D" opacity="0.5">Minimal penetration without anchoring</text>
+
+  <!-- Markers -->
+  <defs>
+    <marker id="arrow-main" markerWidth="10" markerHeight="10" refX="0" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#2F4F4F" />
+    </marker>
+  </defs>
+</svg>

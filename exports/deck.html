@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>PUDDING: Structural Diagnostics of Health Obligation Internalisation</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/theme/white.css">
+    <style>
+        .reveal h1, .reveal h2 { color: #2F4F4F; text-transform: none; font-family: "Helvetica", sans-serif; font-weight: 600; }
+        .reveal p, .reveal li { color: #2F4F4F; font-family: "Georgia", serif; font-size: 0.8em; line-height: 1.4; }
+        .reveal .controls { color: #6C757D; }
+        .reveal .progress { color: #6C757D; }
+        .slide-content { display: flex; align-items: center; justify-content: space-between; }
+        .slide-text { width: 45%; text-align: left; }
+        .slide-visual { width: 50%; }
+        .reveal img { border: none; box-shadow: none; background: none; }
+        .epistemic-caution { font-size: 0.5em !important; color: #6C757D; font-style: italic; margin-top: 20px; border-top: 0.5px solid #CED4DA; padding-top: 10px; }
+    </style>
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+
+            <!-- Slide 1: Puzzle -->
+            <section>
+                <h2>The Conversion Gap: Why Ratification ≠ Capacity</h2>
+                <div class="slide-content">
+                    <div class="slide-text">
+                        <ul>
+                            <li><strong>The Observation:</strong> A widening gap between formal treaty commitment (D2) and domestic technical capacity (D1).</li>
+                            <li><strong>The Hypothesis:</strong> Structural failure in the institutional architecture that translates signals into action.</li>
+                            <li><strong>The Focus:</strong> Moving from compliance scores to structural diagnostics.</li>
+                        </ul>
+                    </div>
+                    <div class="slide-visual">
+                        <img src="../figures/research_architecture.svg" alt="Research Architecture">
+                    </div>
+                </div>
+                <div class="epistemic-caution">
+                    Note: Gap is consistent with capacity-based non-compliance; structural diagnostic generates hypotheses, not causal proof.
+                </div>
+            </section>
+
+            <!-- Slide 2: Empirical Signal -->
+            <section>
+                <h2>Statistical Persistence and Path Dependence</h2>
+                <div class="slide-content">
+                    <div class="slide-text">
+                        <ul>
+                            <li><strong>Finding:</strong> Model C (Structural RF) fails to beat the lag-1 persistence baseline (RMSE 8.890 vs 7.687).</li>
+                            <li><strong>Interpretation:</strong> High institutional inertia; current capacity is heavily conditioned by prior structural states.</li>
+                            <li><strong>Signal:</strong> Regulatory Quality and temporal trends are dominant statistical associates.</li>
+                        </ul>
+                    </div>
+                    <div class="slide-visual">
+                        <!-- Placeholder for ML visual if needed, using architecture for now -->
+                        <img src="../figures/research_architecture.svg" alt="Empirical Lane" style="clip-path: inset(0 66% 0 0);">
+                    </div>
+                </div>
+                <div class="epistemic-caution">
+                    ML R² = 0.044. Model is a structural characterisation instrument, not a cross-country forecaster.
+                </div>
+            </section>
+
+            <!-- Slide 3: Legal Conversion -->
+            <section>
+                <h2>The Anchoring Bottleneck: Mapping Legal Gaps</h2>
+                <div class="slide-content">
+                    <div class="slide-text">
+                        <ul>
+                            <li><strong>Analysis:</strong> Rights Safeguards (2.33) are strongest; Procedural obligations (1.00) are weakest.</li>
+                            <li><strong>Observation:</strong> PoE (Points of Entry) obligations represent the largest gap cluster (51%).</li>
+                            <li><strong>Implication:</strong> 1985 Health Regulation creates an "Obsolescence Trap" for modern IHR.</li>
+                        </ul>
+                    </div>
+                    <div class="slide-visual">
+                         <img src="../figures/pudding_layer_metaphor.svg" alt="Legal Anchoring Layer">
+                    </div>
+                </div>
+                <div class="epistemic-caution">
+                    NormTrace outputs are AI-assisted and preliminary; requires expert legal validation.
+                </div>
+            </section>
+
+            <!-- Slide 4: Propagation -->
+            <section>
+                <h2>Signal Loss in the Institutional Graph</h2>
+                <div class="slide-content">
+                    <div class="slide-text">
+                        <ul>
+                            <li><strong>Metric:</strong> Legal Anchoring (N02) has the highest Impact Reach (IR = 3.599).</li>
+                            <li><strong>Dynamics:</strong> Gaps at anchoring propagate to coordination (N05) and oversight (N09).</li>
+                            <li><strong>Risk:</strong> "Signal Loss" occurs when obligations fail to find a domestic legal receptor.</li>
+                        </ul>
+                    </div>
+                    <div class="slide-visual">
+                        <img src="../figures/signal_loss_propagation.svg" alt="Signal Loss Map">
+                    </div>
+                </div>
+                <div class="epistemic-caution">
+                    IR values are structural hypotheses based on researcher-assigned edge weights; not empirical parameters.
+                </div>
+            </section>
+
+            <!-- Slide 5: The Pudding Metaphor -->
+            <section>
+                <h2>The "Pudding" Model of Structural Conditionality</h2>
+                <div class="slide-content">
+                    <div class="slide-text">
+                        <ul>
+                            <li><strong>Conditionality:</strong> Each layer must "set" (Ratification → Anchoring → Coordination → Oversight → Durability).</li>
+                            <li><strong>Termination:</strong> Level 0 gaps act as leaks where the signal terminates.</li>
+                            <li><strong>Stickiness:</strong> Path dependence is the "stickiness" of the layers.</li>
+                        </ul>
+                    </div>
+                    <div class="slide-visual">
+                        <img src="../figures/pudding_layer_metaphor.svg" alt="Pudding Metaphor">
+                    </div>
+                </div>
+                <div class="epistemic-caution">
+                    Analytical device, not a causal model. Institutions are politically contested, unlike physical structures.
+                </div>
+            </section>
+
+            <!-- Slide 6: Contribution -->
+            <section>
+                <h2>A Structural Diagnostic for Global Governance</h2>
+                <div class="slide-content">
+                    <div class="slide-text">
+                        <ul>
+                            <li><strong>Utility:</strong> Identifies conversion bottlenecks at an obligation-level resolution.</li>
+                            <li><strong>Synergy:</strong> Convergence between ML (Regulatory Quality) and Legal (Anchoring) findings.</li>
+                            <li><strong>Status:</strong> A multi-method instrument for generating structured hypotheses.</li>
+                        </ul>
+                    </div>
+                    <div class="slide-visual">
+                        <img src="../figures/research_architecture.svg" alt="Closing Architecture">
+                    </div>
+                </div>
+                <div class="epistemic-caution">
+                    Triangulation is partial; BPE-ICR and ML are methodologically dependent. Recommends replication beyond Mexico.
+                </div>
+            </section>
+
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.js"></script>
+    <script>
+        Reveal.initialize({
+            center: true,
+            hash: true,
+            transition: 'fade',
+            margin: 0.1,
+            width: 1200,
+            height: 700
+        });
+    </script>
+</body>
+</html>
