@@ -1,0 +1,66 @@
+<svg width="1000" height="700" viewBox="0 0 1000 700" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1000" height="700" fill="#FFFFFF"/>
+
+  <!-- Strata Layers -->
+  <!-- Layer 5: Durability -->
+  <rect x="200" y="520" width="600" height="100" fill="#F8F9FA" stroke="#6C757D" stroke-width="0.5"/>
+  <text x="500" y="575" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#2F4F4F">5. DURABILITY (Institutional Memory &amp; Routines)</text>
+  <text x="500" y="600" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#6C757D">Finding: RF does not beat lag-1 persistence (Inertia)</text>
+
+  <!-- Layer 4: Circulation -->
+  <rect x="200" y="420" width="600" height="100" fill="#F1F3F5" stroke="#6C757D" stroke-width="0.5"/>
+  <text x="500" y="475" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#2F4F4F">4. INSTITUTIONAL CIRCULATION (Coordination &amp; Oversight)</text>
+  <text x="500" y="500" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#6C757D">Mexico: Congress betweenness = 0.000; Admin coordination uncodified</text>
+
+  <!-- Layer 3: Anchoring (The Bottleneck) -->
+  <rect x="200" y="320" width="600" height="100" fill="#FFF9DB" stroke="#D4AF37" stroke-width="1"/>
+  <text x="500" y="375" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#2F4F4F">3. LEGAL ANCHORING (Domestic Law &amp; Mandates)</text>
+  <text x="500" y="400" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#D4AF37">Gap: D2=100 vs D1=60 | Procedural Mean = 1.00</text>
+
+  <!-- Layer 2: Reception -->
+  <rect x="200" y="220" width="600" height="100" fill="#E9ECEF" stroke="#6C757D" stroke-width="0.5"/>
+  <text x="500" y="275" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#2F4F4F">2. FORMAL RECEPTION (Ratification &amp; Engagement)</text>
+  <text x="500" y="300" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#6C757D">Mexico: D2 = 100 | WHA Engagement (D4) = 43.8</text>
+
+  <!-- Layer 1: Signal -->
+  <rect x="200" y="120" width="600" height="100" fill="#FFFFFF" stroke="#6C757D" stroke-width="0.5" stroke-dasharray="4"/>
+  <text x="500" y="175" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#2F4F4F">1. INTERNATIONAL OBLIGATION (Treaty Signal)</text>
+
+  <!-- Signal Path -->
+  <!-- Top Arrow -->
+  <path d="M 500 50 L 500 120" stroke="#2F4F4F" stroke-width="4" marker-end="url(#arrowhead)"/>
+  <text x="515" y="85" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#2F4F4F">International Signal (IHR 2005)</text>
+
+  <!-- Level 2-3: Attenuation -->
+  <path d="M 500 300 L 500 320" stroke="#2F4F4F" stroke-width="3" marker-end="url(#arrowhead)"/>
+  <text x="515" y="315" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#8B0000">ATTENUATION (D2/D1 Gap)</text>
+
+  <!-- Level 3: Termination & Leakage -->
+  <!-- Termination -->
+  <line x1="450" y1="350" x2="450" y2="400" stroke="#8B0000" stroke-width="2" stroke-dasharray="2"/>
+  <path d="M 445 400 L 455 400" stroke="#8B0000" stroke-width="2"/>
+  <text x="310" y="390" font-family="Helvetica, Arial, sans-serif" font-size="10" text-anchor="end" fill="#8B0000">TERMINATION (Level 0 Gaps)</text>
+
+  <!-- Leakage (1985 Reglamento) -->
+  <path d="M 550 350 Q 600 350 650 320" stroke="#8B0000" stroke-width="1.5" stroke-dasharray="4" fill="none" marker-end="url(#arrowhead-red)"/>
+  <text x="660" y="325" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#8B0000">LEAKAGE (1985 Obsolescence Trap)</text>
+  <text x="660" y="340" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#6C757D">PoE obligations = 51% gaps</text>
+
+  <!-- Deep Signal penetration -->
+  <path d="M 500 420 L 500 450" stroke="#2F4F4F" stroke-width="1.5" opacity="0.6" marker-end="url(#arrowhead)"/>
+  <path d="M 500 520 L 500 540" stroke="#2F4F4F" stroke-width="0.8" opacity="0.3" marker-end="url(#arrowhead)"/>
+
+  <!-- Rights Safeguards Note -->
+  <text x="210" y="350" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#2F4F4F">Rights Safeguards (2.33)</text>
+  <text x="210" y="365" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#6C757D">anchored in non-IHR law</text>
+
+  <!-- Markers -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="0" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#2F4F4F" />
+    </marker>
+    <marker id="arrowhead-red" markerWidth="10" markerHeight="10" refX="0" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#8B0000" />
+    </marker>
+  </defs>
+</svg>
