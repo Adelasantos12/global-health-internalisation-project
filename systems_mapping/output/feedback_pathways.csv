@@ -1,0 +1,4 @@
+path_id,length,path_string,path_score,feedback_loop_nodes,edge_ids
+FB0001,4,N01 -> N06 -> N03 -> N02 -> N10,0.016000,N10-N06,E02|E31|E03|E07
+FB0002,4,N01 -> N03 -> N02 -> N11 -> N12,0.108000,N11-N12,E01|E03|E11|E14
+FB0003,4,N01 -> N03 -> N02 -> N10 -> N06,0.032000,N10-N06,E01|E03|E07|E08

@@ -1,0 +1,32 @@
+edge_id,source,target,sign,intensity_label,intensity_numeric,evidence_basis,uncertainty_label,uncertainty_note,feedback_loop,pathway_label
+E01,N01,N03,positive,moderate,0.5,L+T,low,Ratification gateway is well-documented in treaty law,NA,Obligation entry via ratification
+E02,N01,N06,positive,moderate,0.5,E+L,low,WHA participation captures international obligation engagement,NA,Obligation entry via WHA
+E03,N03,N02,positive,moderate,0.4,T+L,moderate,Ratification triggers but does not guarantee legal anchoring; D2=100 D1=60 gap in Mexico,NA,Ratification to legal anchoring
+E04,N02,N04,positive,strong,0.7,L+T,moderate,Legal anchor provides mandate for institutional focal point designation,NA,Legal to focal point
+E05,N04,N05,positive,moderate,0.5,L+T,moderate,Focal point drives inter-agency coordination; Mexico DGE to multi-ministry,NA,Focal point to coordination
+E06,N05,N08,positive,moderate,0.4,T,high,Coordination enables normative adaptation; theorised not directly tested,NA,Coordination to normative change
+E07,N02,N10,positive,moderate,0.4,L+T,moderate,Legal mandate creates reporting obligations; procedural gaps weaken in Mexico,NA,Legal to reporting
+E08,N10,N06,positive,moderate,0.4,E+L,moderate,Reporting feeds back into WHA participation quality,FL-3,Reporting to engagement
+E09,N12,N13,positive,strong,0.8,E,low,ICI accumulation drives institutional memory; year_trend dominance,FL-1,ICI to durability
+E10,N13,N12,positive,strong,0.8,E+T,low,Core path-dependence; past ICI predicts future ICI,FL-1,Durability to ICI
+E11,N02,N11,positive,strong,0.6,E+T,moderate,Legal capacity is a component of regulatory quality,FL-2,Legal anchoring to regulatory quality
+E12,N05,N11,positive,strong,0.7,E+T,moderate,Coordination capacity is a core component of regulatory quality,FL-2,Coordination to regulatory quality
+E13,N09,N11,positive,moderate,0.5,E+T,moderate,Oversight reinforces regulatory accountability,NA,Oversight to regulatory quality
+E14,N11,N12,positive,strong,0.9,E,low,Strongest empirical signal rq_est importance 0.565,FL-2,Regulatory quality to ICI
+E15,N19,N11,positive,moderate,0.4,E,low,Material resources enable regulatory infrastructure; log_gdp_pc importance 0.027,NA,GDP to regulatory quality
+E16,N16,N09,positive,moderate,0.5,E+T,moderate,Democratic systems maintain legislative oversight,NA,Democracy to oversight
+E17,N16,N11,positive,moderate,0.4,E,moderate,Correlated in data; direction theoretically plausible,NA,Democracy to regulatory quality
+E18,N15,N10,positive,moderate,0.4,E+T,moderate,Deliberative capacity enables use of monitoring information,FL-3,Deliberation to reporting
+E19,N15,N09,positive,moderate,0.3,T,high,Civil society engagement strengthens legislative accountability; theorised,NA,Deliberation to oversight
+E20,N18,N14,positive,moderate,0.5,E+T,moderate,Populist-authoritarian configurations associated with personalised governance,FL-4,Populism to executive discretion
+E21,N14,N08,ambivalent,strong,0.6,E+L,moderate,Stabilising in acute emergencies; potentially eroding if chronic; Mexico COVID observation,FL-4,Executive discretion to normative change
+E22,N14,N05,negative,moderate,-0.4,L+T,high,Chronic executive bypass may weaken inter-agency coordination; theorised,FL-4,Executive discretion to coordination
+E23,N18,N11,negative,moderate,-0.4,E,moderate,Constrained polarised profile has lower rq_est,FL-4,Populism to regulatory quality
+E24,N17,N02,ambivalent,weak,0.2,T,high,High veto players hinder new anchoring but protect existing; Tsebelis ambivalence,NA,Veto players to legal anchoring
+E25,N17,N08,negative,weak,-0.2,T,high,High veto players slow normative adaptation; theorised,NA,Veto players to normative change
+E26,N20,N05,negative,moderate,-0.5,L+T,moderate,Federal-state gap weakens effective coordination; observed in Mexico NormTrace,NA,Federal gap to coordination
+E27,N20,N10,negative,moderate,-0.4,L+T,moderate,Implementation gaps at subnational level degrade aggregate reporting,NA,Federal gap to reporting
+E28,N21,N02,negative,strong,-0.7,L,low,Obsolete regulation = anchoring that fails current obligations; Mexico 1985 Reglamento,FL-5,Obsolescence to legal anchoring
+E29,N21,N04,negative,moderate,-0.4,L+H,moderate,Old mandates may not reflect current institutional architecture,FL-5,Obsolescence to focal point
+E30,N19,N05,positive,moderate,0.4,E,moderate,Wealthier states have more administrative infrastructure; health_exp_gdp importance,NA,GDP to coordination
+E31,N06,N03,positive,weak,0.2,T,high,Engagement may support future treaty uptake; speculative,NA,Engagement to ratification

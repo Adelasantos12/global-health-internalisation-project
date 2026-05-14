@@ -1,0 +1,11 @@
+rank,node_id,label,category,LPS_L3,IR_L3,CR_L3,interpretation
+1,N01,International_Obligation,input,1680.0000,1.680000,0.000000,High leverage: broad downstream reach with few upstream controls — candidate for targeted intervention
+2,N06,WHA_Engagement,institutional,0.0000,0.000000,0.500000,High control: many upstream determinants — improving this node requires upstream changes first
+3,N08,Normative_Change,institutional,0.0000,0.000000,0.000000,Low overall connectivity
+4,N03,Treaty_Ratification,institutional,0.0000,0.000000,0.600000,High control: many upstream determinants — improving this node requires upstream changes first
+5,N07,FCTC_Compliance,institutional,0.0000,0.000000,0.000000,Low overall connectivity
+6,N12,ICI_Score,outcome,0.0000,0.000000,0.000000,Low overall connectivity
+7,N10,Reporting_Capacity,institutional,0.0000,0.000000,0.080000,High control: many upstream determinants — improving this node requires upstream changes first
+8,N14,Executive_Discretion,political,0.0000,0.000000,0.000000,Low overall connectivity
+9,N04,Focal_Point_Mandate,institutional,0.0000,0.000000,0.140000,High control: many upstream determinants — improving this node requires upstream changes first
+10,N15,Deliberation_Quality,political,0.0000,0.000000,0.000000,Low overall connectivity

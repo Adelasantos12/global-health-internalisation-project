@@ -1,0 +1,60 @@
+======================================================================
+BPE-ICR ANALYSIS — SUMMARY REPORT
+Domestic Health Obligation Internalisation System
+Analysis date: 2026-05-14 | Version: 0.1
+======================================================================
+
+EPISTEMOLOGICAL CAUTION
+----------------------------------------
+All edge weights are researcher-assigned hypotheses.
+Results are structural diagnostics, not causal findings.
+Do not interpret as predictions or policy recommendations.
+
+GRAPH STRUCTURE
+----------------------------------------
+  Nodes:              21
+  Edges:              31
+  Start node:         N01
+  Max path length:    4 edges
+  Fragile threshold:  0.3
+
+PATH ENUMERATION
+----------------------------------------
+  Length 1:     2 paths
+  Length 2:     2 paths
+  Length 3:     4 paths
+  Length 4:     6 paths
+  Total:     14 paths
+  Feedback-embedded: 3
+  Fragile (min w < 0.3): 5
+
+TOP LEVERAGE POINTS (LPS at L=3)
+----------------------------------------
+  Rank  Node     Label                               LPS       IR       CR
+  1     N01      International_Obligation       1680.000   1.6800   0.0000
+  2     N06      WHA_Engagement                    0.000   0.0000   0.5000
+  3     N08      Normative_Change                  0.000   0.0000   0.0000
+  4     N03      Treaty_Ratification               0.000   0.0000   0.6000
+  5     N07      FCTC_Compliance                   0.000   0.0000   0.0000
+
+INTERPRETATION GUIDE
+----------------------------------------
+  LPS > 5.0:  High leverage candidate
+  LPS 2-5:    Moderate leverage
+  LPS < 0.5:  High control (upstream-dependent)
+  Fragile:    End-to-end effect constrained by weakest link
+  Feedback:   Path passes through a reinforcing or balancing loop
+
+FILES GENERATED
+----------------------------------------
+  output/pathway_scores.csv
+  output/node_ir_cr_lps.csv
+  output/top_leverage_points.csv
+  output/feedback_pathways.csv
+  output/fragile_chains.csv
+  output/summary_report.txt
+
+======================================================================
+All assumptions documented in BPE_ICR_METHOD_NOTE.md
+All edge weights editable in edges.csv
+======================================================================

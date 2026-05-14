@@ -1,0 +1,22 @@
+node_id,label,description,category,proxy_variable,proxy_source,data_available,notes
+N01,International_Obligation,International health obligation entering the domestic system (IHR FCTC Pandemic Agreement WHA resolution),input,NA,NA,FALSE,External trigger; not a node to be modelled but the system input
+N02,Legal_Anchoring,Quality and specificity of domestic legal vehicle for the obligation (constitutional statutory regulatory),institutional,D1_legal,e-SPAR IHR Capacity 1,TRUE,ICI dimension D1; weight 30%
+N03,Treaty_Ratification,Formal ratification of international instruments; breadth of treaty engagement,institutional,D2_ratification,WHO/PAHO treaty database,TRUE,ICI dimension D2; weight 20%
+N04,Focal_Point_Mandate,Designation of institution(s) with formal operational responsibility for IHR/health governance,institutional,normtrace_obl001_anchoring,NormTrace IHR-OBL-001,PARTIAL,Ordinal 0-5; derived from NormTrace legal mapping; Mexico = 3/5
+N05,Admin_Coordination,Inter-ministerial inter-agency and federal-state coordination capacity,institutional,rq_est,WGI World Bank,TRUE,Regulatory quality (WGI) as proxy; strongest empirical signal overall
+N06,WHA_Engagement,Active participation in WHO governance; WHA session engagement by role,institutional,D4_wha,WHA participation records,TRUE,ICI dimension D4; weight 20%
+N07,FCTC_Compliance,Compliance with FCTC/MPOWER obligations; tobacco control governance capacity,institutional,D3_fctc,WHO FCTC Secretariat,TRUE,ICI dimension D3; weight 15%
+N08,Normative_Change,Domestic normative adaptation; emergency law changes; post-crisis legal evolution,institutional,D5_norm_change,PANDEM-C + V-Dem v15,TRUE,ICI dimension D5; weight 15%
+N09,Legislative_Oversight,Parliamentary committee oversight; budget approval; treaty ratification; audit functions,institutional,v2exrescon,V-Dem v15,TRUE,Multiple V-Dem proxies available; v2exrescon + v2lgoppart
+N10,Reporting_Capacity,e-SPAR submissions; WHA reporting; domestic accountability reporting,institutional,D4_wha_partial,D4 + NormTrace,PARTIAL,Partially captured in D4; procedural gaps identified in NormTrace
+N11,Regulatory_Quality,State capacity to formulate and implement sound policies and regulations,aggregate,rq_est,WGI World Bank,TRUE,Dominant predictor in RF model (importance 0.565); aggregates multiple institutional inputs
+N12,ICI_Score,Composite Internalisation Capacity Index (0-100),outcome,ICI,ICI panel,TRUE,Primary outcome variable; 252 observations 18 countries 2011-2024
+N13,Impl_Durability,Embedded institutional routines that survive government transitions,outcome_process,year_trend,Constructed,TRUE,Proxied by temporal trend in ICI; represents accumulated institutional memory
+N14,Executive_Discretion,Use of decree and emergency powers; personalised executive health governance,political,v2exl_legitlead,V-Dem v15,TRUE,Leader legitimation proxy; 4th in feature importance; ambivalent sign
+N15,Deliberation_Quality,Quality of national deliberative processes; civil society engagement,political,v2dlcountr,V-Dem v15,TRUE,5th in feature importance (0.034)
+N16,Liberal_Democracy,Democratic accountability constraints; rule of law; civil liberties,political,v2x_libdem,V-Dem v15,TRUE,Lower importance than rq_est but conceptually important
+N17,Veto_Players,Number of institutional actors whose agreement is required for policy change,political,n_veto_players,DPI 2020,TRUE,Low ML importance; theoretically ambivalent
+N18,Populism_Config,Populism score interacted with left-right ideology; political-authority configuration,political,popul_x_lr,GlobalPopulismDB,TRUE,6th in feature importance (0.030); interaction term
+N19,GDP_Capacity,State material resources (log GDP per capita; health expenditure),contextual,log_gdp_pc,WDI World Bank,TRUE,7th in feature importance (0.027)
+N20,Federal_State_Gap,Degree of misalignment between federal legal obligations and subnational implementation,structural,normtrace_fed_gap_count,NormTrace gap types,PARTIAL,Theorised and observed in Mexico; no quantitative panel proxy available
+N21,Regulatory_Obsolescence,Age and currency of key domestic regulatory instruments relative to current international obligations,structural,normtrace_obsolescence_flag,NormTrace update-review flags,PARTIAL,Qualitative; observed in Mexico (1985 Reglamento); no quantitative panel proxy
